@@ -3799,7 +3799,7 @@ Daar kunt u het objecttype kiezen om te plaatsen of te bewerken;</translation>
     <message>
         <location filename="../ui/widgets/tool_selector.py" line="119" />
         <source>Left Click/Drag: edit an existing note (duration on body, pitch+time on notehead). Left Click/Drag in empty space: create a note, then drag to set it. Right Click: delete note. Double Click: set/reset custom notehead.</source>
-        <translation>Linksklik/sleep: bewerk een bestaande noot (duur op de nootstok, toonhoogte+tijd op de nootkop). Linksklik/sleep in lege ruimte: maak een noot en sleep daarna om deze in te stellen. Rechtsklik: verwijder noot. Dubbelklik: stel aangepaste nootkop in/reset.</translation>
+        <translation>Linksklik/sleep: bewerk een bestaande noot (duur op de noot-body, toonhoogte+tijd op de nootkop). Linksklik/sleep in lege ruimte: maak een noot en sleep daarna om deze in te stellen. Rechtsklik: verwijder noot. Dubbelklik: stel aangepaste nootkop in/reset.</translation>
     </message>
     <message>
         <location filename="../ui/widgets/tool_selector.py" line="120" />

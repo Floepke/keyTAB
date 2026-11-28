@@ -71,6 +71,7 @@ click returns to the normal view.
 	- `bash utils/update_translations.sh`
 - Translate German or Dutch strings with Qt Linguist:
 	- Open `i18n/keytab_de.ts` or `i18n/keytab_nl.ts` and edit the translations.
+	- In VS Code, associate `**/i18n/keytab_*.ts` with XML to prevent TypeScript errors.
 - Optional: prefill untranslated strings using a translation service (LibreTranslate-compatible API):
 	- `python utils/auto_translate_ts.py i18n/keytab_nl.ts --source en --target nl`
 	- `python utils/auto_translate_ts.py i18n/keytab_de.ts --source en --target de`
